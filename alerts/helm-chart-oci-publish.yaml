@@ -14,7 +14,7 @@ spec:
     pipelineName: helm-chart-oci-publish
     chartsDir: addons
     excludedCharts: cronjob-common
-    registry: oci://${IMAGE_REGISTRY_HOST}/docker-local
+    registry: oci://${EXTERNAL_IMAGE_REGISTRY_HOST}/docker-local
   eventSources:
     - kind: GitRepository
       name: nguiland-ops-helm
