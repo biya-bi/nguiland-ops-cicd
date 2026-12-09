@@ -5,8 +5,6 @@ metadata:
   namespace: cicd
 spec:
   repositories:
-    - name: nguiland-ops-docker
-    - name: nguiland-ops-helm
     - name: ops-apps-postgres-provisioner
     - name: ops-charts-ingress-ip-discoverer
     - name: ops-charts-postgres-provisioner
